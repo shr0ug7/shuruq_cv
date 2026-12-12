@@ -44,23 +44,6 @@ body {
   border-right: 1px solid var(--border-soft);
 }
 
-.avatar-wrapper {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 28px;
-}
-
-.avatar-circle {
-  width: 132px;
-  height: 132px;
-  border-radius: 50%;
-  background-color: var(--accent-pink);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  box-shadow: 0 4px 12px rgba(192, 108, 132, 0.25);
-}
-
 .sidebar-section {
   margin-bottom: 26px;
 }
@@ -70,26 +53,13 @@ body {
   align-items: center;
   background-color: var(--pill-bg);
   border-radius: 30px;
-  padding: 6px 16px 6px 6px;
+  padding: 8px 18px;
   margin-bottom: 14px;
 }
 
 .main-pill {
   display: inline-flex;
   padding-right: 26px;
-}
-
-.pill-icon {
-  width: 34px;
-  height: 34px;
-  border-radius: 50%;
-  background-color: var(--accent-pink);
-  color: #ffffff;
-  display: inline-flex;
-  align-items: center;
-  justify-content: center;
-  margin-right: 12px;
-  flex-shrink: 0;
 }
 
 .pill-header h2 {
@@ -321,7 +291,7 @@ body {
 
 .timeline {
   border-left: 2px solid var(--pill-bg);
-  margin-left: 22px;
+  margin-left: 16px;
   padding-left: 20px;
 }
 
